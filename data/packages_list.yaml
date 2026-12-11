@@ -30,6 +30,14 @@ Python.PythonInstallManager:
   name: Python Install Manager
   icon: python.3.10.2.svg
   description: Helps install Python.
+ArtCraft.PHotoCraft:
+  name: PhotoCraft
+  icon: photocraft.png
+  description: Free Photoshop alternative.
+ArtCraft.FilmCraft:
+  name: FilmCraft
+  icon: filmcraft.png
+  description: Free Premiere alternative.
 PeterPawlowski.foobar2000:
   name: Foobar2000
   icon: foobar2000.2.1.5.png
